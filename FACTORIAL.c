@@ -11,6 +11,6 @@ printf("THE FACTORAL OF %d = %d",num,result);
 return 0;
 }
  int factorial (int num){      //function defination
- if(num<1) return 1;
+ if(num<=1) return 1;
 else return num*factorial(num-1);
 }
