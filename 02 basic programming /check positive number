@@ -1,0 +1,19 @@
+#include <stdio.h>
+int main (){
+  int num;
+    printf("ENTER YOUR NUM:");
+    scanf("%d",&num);
+if(num>0)
+{
+printf("POSITIVE");
+}
+else if(num==0)
+{
+printf("ZERO IS NOT POSITVE OR NEGATIVE");
+}
+else 
+{
+  printf("NEGATIVE");
+}
+return 0;
+}
